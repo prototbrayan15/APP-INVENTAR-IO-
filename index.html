@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INVENTAR-IO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>INVENTAR-IO</h1>
+    <p>Sistema moderno de inventario para tiendas minoritarias</p>
+  </header>
+
+  <main class="contenedor">
+    <section class="formulario">
+      <h2>Registrar Producto</h2>
+      <input type="text" id="nombre" placeholder="Nombre del producto" />
+      <input type="number" id="cantidad" placeholder="Cantidad" />
+      <input type="number" id="precio" placeholder="Precio" />
+      <button id="btnAgregar">Agregar Producto</button>
+    </section>
+
+    <section class="busqueda">
+      <h2>Buscar Producto</h2>
+      <input type="text" id="buscar" placeholder="Buscar producto" />
+    </section>
+
+    <section class="estadisticas">
+      <div class="caja">
+        <h3 id="totalProductos">0</h3>
+        <p>Productos</p>
+      </div>
+      <div class="caja">
+        <h3 id="valorTotal">$0</h3>
+        <p>Valor Inventario</p>
+      </div>
+    </section>
+
+    <h2 class="tituloInventario">Inventario</h2>
+    <div id="listaProductos" class="productos"></div>
+  </main>
+
+  <footer>
+    <p>Proyecto desarrollado por:</p>
+    <p>Brayan Stiven Palacios Reyes</p>
+    <p>Andres Felipe Posada Rodriguez</p>
+    <p>Daniel Santiago Paredes Daza</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
